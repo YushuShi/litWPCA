@@ -1,0 +1,7 @@
+^analysis$
+^local-only$
+^README\.md$
+^\.gitignore$
+^\.github$
+^.*\.Rproj$
+^\.Rproj\.user$

@@ -1,0 +1,7 @@
+useDynLib(litWPCA, .registration = TRUE, .fixes = "C_")
+export(weighted_pca)
+export(literature_matrix)
+export(zhu_example)
+importFrom(stats, fitted)
+S3method(fitted, lit_wpca)
+S3method(print, lit_wpca)

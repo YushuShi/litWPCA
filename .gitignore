@@ -1,0 +1,17 @@
+local-only/
+ZhuF_2020_*.csv
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+.Rproj.user/
+*.Rproj
+.DS_Store
+*.tar.gz
+*.Rcheck/
+src/*.o
+src/*.so
+src/*.dll
+src/*.dylib
+src/*.a
+src/symbols.rds

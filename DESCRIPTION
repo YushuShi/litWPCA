@@ -1,0 +1,18 @@
+Package: litWPCA
+Type: Package
+Title: Weighted Principal Components for Sparse Literature Evidence
+Version: 0.1.0
+Authors@R: person("Yushu", "Shi", email = "36617896+YushuShi@users.noreply.github.com",
+    role = c("aut", "cre"))
+Description: Fit low-rank models to matrices of reported associations using
+    entry-specific weights, unpenalised column intercepts and alternating ridge
+    regressions. Construct auxiliary covariates for feature selection while
+    retaining information on which features have supporting evidence.
+    Includes a worked example with gut microbiome studies of schizophrenia.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: stats, utils
+NeedsCompilation: yes
+URL: https://github.com/YushuShi/litWPCA
+BugReports: https://github.com/YushuShi/litWPCA/issues
